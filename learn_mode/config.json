@@ -1,0 +1,16 @@
+{
+    "question_types": ["mc", "tf", "written"],
+    "answer_with": "back",
+    "round_size": 7,
+    "num_choices": 4,
+    "typo_tolerance": 0.85,
+    "ignore_accents": false,
+    "ignore_parentheses": true,
+    "alternative_separators": ";/",
+    "include_suspended": false,
+    "extra_search": "",
+    "tag_missed": false,
+    "missed_tag": "LearnMode::missed",
+    "auto_advance_ms": 900,
+    "field_map": {}
+}
